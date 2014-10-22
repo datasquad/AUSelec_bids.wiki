@@ -5,7 +5,7 @@ This is the MATLAB file I used to extract data:
 % Only extracts "ENERGY" bids
 % see "Bid file notes.tex" for details on information in the zip files
 
-`clc;
+clc;
 
 a = dir('reduced_PUBLIC_YESTBID*.mat');       % load file info of all csv files
 nof = numel(a);         % number of csv files
@@ -101,5 +101,3 @@ end   % end of csv files loop
 
 temp2 = 2;
 % end
-
-`
