@@ -1,4 +1,4 @@
-Welcome to the AUSelec_bids wiki!
+# Welcome to the AUSelec_bids wiki!
 
 Here are the data:
 
@@ -40,3 +40,8 @@ Col 32 - BIDVERSION<br>
 <br>
 From our discussion one day in Ralf's office we realised that we also need:<br>
 Col 11 - MAXAVAIL, this would normally be the sum of all committed quantities but can be set to 0 when the generator is offline (despite the band quantities still showing positive entries)
+
+# Previous extraction approach
+
+1. Reduce the big csv files and extract "ENERGY" entries only (see reduce_csv_size_dot_m.pdf)
+2. Loop through all available csv files and save in generator specific text files (see extract_data_dot_m.pdf)
