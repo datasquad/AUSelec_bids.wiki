@@ -37,3 +37,6 @@ Col 19-28 BANDAVAIL1-10<br>
 Col 30 - PERIODID<br>
 Col 31 - LASTCHANGED<br>
 Col 32 - BIDVERSION<br>
+<br>
+From our discussion one day in Ralf's office we realised that we also need:<br>
+Col 11 - MAXAVAIL, this would normally be the sum of all committed quantities but can be set to 0 when the generator is offline (despite the band quantities still showing positive entries)
