@@ -12,28 +12,28 @@ Col 1<br>
 C - indicates new Table Section (1st section price bands, 2nd section quantities)<br>
 D - data<br>
 I - End of File<br>
-
-COLUMN notes for Section 1 - Price Bands
-
-Col 4 - AEMO
-Col 5 - SETTLEMENTDATE - date for which energy is offered
-Col 6 - Generator Names, DUID code
-Col 7 - Bid types (Energy, Raise..., Lower...)
-Col 8 - BIDSETTLEMENTDATE - not sure
-Col 9 - BIDOFFERDATE - day and time at which the bid was published
+<br>
+COLUMN notes for Section 1 - Price Bands<br>
+<br>
+Col 4 - AEMO<br>
+Col 5 - SETTLEMENTDATE - date for which energy is offered<br>
+Col 6 - Generator Names, DUID code<br>
+Col 7 - Bid types (Energy, Raise..., Lower...)<br>
+Col 8 - BIDSETTLEMENTDATE - not sure<br>
+Col 9 - BIDOFFERDATE - day and time at which the bid was published<br>
 Col 10 - FIRSTDISPATCH - day and time from which the new bid is valid. This is 2nd 5 min period to start after BIDOFFERDATE or 4:05am if bid is for next day
-Col 11 - FIRSTPREDISPATCH - this is the first time the new bid is included in predispatch
-COL 13 - REBIDEXPLANATION
-Col 14-23 - PRICEBAND1-10
-Col 30 - LASTCHANGED
-Col 31 - BIDVERSION
-Col 33 - ENTRYTYPE (REBID, DAILY)
-
-COLUMN notes for Section 2 - Quantity Bands
-
-Col 1 to 9 - as above
-Col 10 - TRADINGPERIOD 4:30 to 4:00
-Col 19-28 BANDAVAIL1-10
-Col 30 - PERIODID
-Col 31 - LASTCHANGED
-Col 32 - BIDVERSION
+Col 11 - FIRSTPREDISPATCH - this is the first time the new bid is included in predispatch<br>
+COL 13 - REBIDEXPLANATION<br>
+Col 14-23 - PRICEBAND1-10<br>
+Col 30 - LASTCHANGED<br>
+Col 31 - BIDVERSION<br>
+Col 33 - ENTRYTYPE (REBID, DAILY)<br>
+<br>
+COLUMN notes for Section 2 - Quantity Bands<br>
+<br>
+Col 1 to 9 - as above<br>
+Col 10 - TRADINGPERIOD 4:30 to 4:00<br>
+Col 19-28 BANDAVAIL1-10<br>
+Col 30 - PERIODID<br>
+Col 31 - LASTCHANGED<br>
+Col 32 - BIDVERSION<br>
