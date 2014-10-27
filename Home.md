@@ -8,10 +8,10 @@ http://www.nemweb.com.au/REPORTS/ARCHIVE/Yesterdays_Bids_Reports/
 
 Notes to AEMO files with Generator bids
 
-Col 1
-C - indicates new Table Section (1st section price bands, 2nd section quantities)
-D - data
-I - End of File
+Col 1<br>
+C - indicates new Table Section (1st section price bands, 2nd section quantities)<br>
+D - data<br>
+I - End of File<br>
 
 COLUMN notes for Section 1 - Price Bands
 
@@ -37,4 +37,3 @@ Col 19-28 BANDAVAIL1-10
 Col 30 - PERIODID
 Col 31 - LASTCHANGED
 Col 32 - BIDVERSION
-
