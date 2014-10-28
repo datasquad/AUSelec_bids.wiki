@@ -3,3 +3,5 @@ Guys, we need to make a decision whether we are using Python 2 or 3. Karolis exc
 It is best if we agree which version to use. I checked out the [Python page](https://wiki.python.org/moin/Python2orPython3) to get advise. The important things from here are that while 2.7 is still supported, it is not being developed any longer. They also list a few reasons why one may stick (for the time being) with Python 2.7. But as far as I can tell I don't think that what we want to do falls into any of these categories.<br>
 
 It also says on the above webpage that 2.7 is the default version on Macs, which is possibly why Karolis used 2.7. What do you guys think? What should we agree on. If you all want to go with 2.7 I am happy to do that as well, but by myself I would go for 3.
+
+Karolis: Ralf, I think that 2.7 would be easier to start because all the tutorials online are mostly in 2.7. I've also read somewhere that it's not that difficult to switch from 2 to 3 after you get the hang of the language itself. I'd prefer to stick to 2.7.
