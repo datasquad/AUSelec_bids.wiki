@@ -20,14 +20,22 @@ Col 5 - SETTLEMENTDATE - date for which energy is offered<br>
 Col 6 - Generator Names, DUID code<br>
 Col 7 - Bid types (Energy, Raise..., Lower...)<br>
 Col 8 - BIDSETTLEMENTDATE - Market date for which the bid was submitted.<br> 
-Col 9 - BIDOFFERDATE - day and time at which the bid was published. Same as last changed!<br>
+Col 9 - BIDOFFERDATE - day and time at which the bid was published. Same as LASTCHANGED!<br>
 Col 10 - FIRSTDISPATCH - day and time from which the new bid is valid. This is 2nd 5 min period to start after BIDOFFERDATE or 4:05am if bid is for next day
 Col 11 - FIRSTPREDISPATCH - this is the first time the new bid is included in predispatch<br>
+col 12 - DAILYENERGYCONSTRAIT - Maximum energy available from Energy Constrained Plant. (Energy Bids Only)
 COL 13 - REBIDEXPLANATION<br>
 Col 14-23 - PRICEBAND1-10<br>
-Col 30 - LASTCHANGED<br>
+col 24 - MINIMUMLOAD - Minimum MW load fast start plant
+col 25 - T1 - Time to synchronise in minutes (Energy Bids Only)
+col 26 - T2 - Time to minimum load in minutes (Energy Bids Only)
+col 27 - T3 - Time at minimum load in minutes (Energy Bids Only)
+col 28 - T4 - Time to shutdown in minutes (Energy Bids Only)
+col 29 - NORMALSTATUS - ON/OFF for loads
+Col 30 - LASTCHANGED - Last date and time record changed. Same as BIDOFFERDATE<br>
 Col 31 - BIDVERSION<br>
-Col 33 - ENTRYTYPE (REBID, DAILY)<br>
+col 32 - MR_FACTOR - Mandatory Restriction Price Scaling Factor
+Col 33 - ENTRYTYPE (REBID, DAILY) - Daily if processed before BidCutOff of previous day, otherwise REBID<br>
 <br>
 COLUMN notes for Section 2 - Quantity Bands<br>
 <br>
