@@ -21,7 +21,7 @@ Col 6 - Generator Names, DUID code<br>
 Col 7 - Bid types (Energy, Raise..., Lower...)<br>
 Col 8 - BIDSETTLEMENTDATE - Market date for which the bid was submitted.<br> 
 Col 9 - BIDOFFERDATE - day and time at which the bid was published. Same as LASTCHANGED!<br>
-Col 10 - FIRSTDISPATCH - day and time from which the new bid is valid. This is 2nd 5 min period to start after BIDOFFERDATE or 4:05am if bid is for next day
+Col 10 - FIRSTDISPATCH - day and time from which the new bid is valid. This is 2nd 5 min period to start after BIDOFFERDATE or 4:05am if bid is for next day<br>
 Col 11 - FIRSTPREDISPATCH - this is the first time the new bid is included in predispatch<br>
 col 12 - DAILYENERGYCONSTRAIT - Maximum energy available from Energy Constrained Plant. (Energy Bids Only)
 COL 13 - REBIDEXPLANATION<br>
