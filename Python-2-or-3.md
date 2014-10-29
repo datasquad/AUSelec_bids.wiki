@@ -5,3 +5,5 @@ It is best if we agree which version to use. I checked out the [Python page](htt
 It also says on the above webpage that 2.7 is the default version on Macs, which is possibly why Karolis used 2.7. What do you guys think? What should we agree on. If you all want to go with 2.7 I am happy to do that as well, but by myself I would go for 3.
 
 Karolis: Ralf, I think that 2.7 would be easier to start because all the tutorials online are mostly in 2.7. I've also read somewhere that it's not that difficult to switch from 2 to 3 after you get the hang of the language itself. I'd prefer to stick to 2.7.
+
+Ralf: That's fine with me. We can stick to 2.7. Indeed they are very similar. I think the main difference is in the use of different modules and in fact the difference in the use of htmllib was the largest difference I had seen so far.
