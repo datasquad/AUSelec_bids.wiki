@@ -26,15 +26,15 @@ Col 11 - FIRSTPREDISPATCH - this is the first time the new bid is included in pr
 col 12 - DAILYENERGYCONSTRAIT - Maximum energy available from Energy Constrained Plant. (Energy Bids Only)
 COL 13 - REBIDEXPLANATION<br>
 Col 14-23 - PRICEBAND1-10<br>
-col 24 - MINIMUMLOAD - Minimum MW load fast start plant
-col 25 - T1 - Time to synchronise in minutes (Energy Bids Only)
-col 26 - T2 - Time to minimum load in minutes (Energy Bids Only)
-col 27 - T3 - Time at minimum load in minutes (Energy Bids Only)
-col 28 - T4 - Time to shutdown in minutes (Energy Bids Only)
-col 29 - NORMALSTATUS - ON/OFF for loads
+col 24 - MINIMUMLOAD - Minimum MW load fast start plant<br>
+col 25 - T1 - Time to synchronise in minutes (Energy Bids Only)<br>
+col 26 - T2 - Time to minimum load in minutes (Energy Bids Only)<br>
+col 27 - T3 - Time at minimum load in minutes (Energy Bids Only)<br>
+col 28 - T4 - Time to shutdown in minutes (Energy Bids Only)<br>
+col 29 - NORMALSTATUS - ON/OFF for loads<br>
 Col 30 - LASTCHANGED - Last date and time record changed. Same as BIDOFFERDATE<br>
 Col 31 - BIDVERSION<br>
-col 32 - MR_FACTOR - Mandatory Restriction Price Scaling Factor
+col 32 - MR_FACTOR - Mandatory Restriction Price Scaling Factor<br>
 Col 33 - ENTRYTYPE (REBID, DAILY) - Daily if processed before BidCutOff of previous day, otherwise REBID<br>
 <br>
 COLUMN notes for Section 2 - Quantity Bands<br>
